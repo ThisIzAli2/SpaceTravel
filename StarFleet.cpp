@@ -1,3 +1,9 @@
+/**
+ * File Name: StarFleet.cpp
+ * Name : Seyed Ali Mirmohammad 
+ * Student Number : 103846267
+ * SEP101 - Assignment 2
+ */
 #include <iostream>
 #include "CargoShip.h"
 #include "Starship.h"

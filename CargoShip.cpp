@@ -1,3 +1,10 @@
+/**
+ * File Name: CargoShip.cpp
+ * Name : Seyed Ali Mirmohammad 
+ * Student Number : 103846267
+ * SEP101 - Assignment 2
+ */
+
 #include "CargoShip.h"
 #include <algorithm>
 #include <cmath>

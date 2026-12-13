@@ -2,7 +2,7 @@
  * File Name: Weapon.h
  * Name : Seyed Ali Mirmohammad 
  * Student Number : 103846267
- * SEP101 - Lab 10: Simulator
+ * SEP101 - Assignment 2
  */
 
 #ifndef WEAPON__H

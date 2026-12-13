@@ -1,3 +1,9 @@
+/**
+ * File Name: Warbird.h
+ * Name : Seyed Ali Mirmohammad 
+ * Student Number : 103846267
+ * SEP101 - Assignment 2
+ */
 #ifndef WARBIRD_H
 #define WARBIRD_H
 

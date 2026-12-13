@@ -1,5 +1,5 @@
 /**
- * File Name: Resistor.h
+ * File Name: Payload.h
  * Name : Seyed Ali Mirmohammad 
  * Student Number : 103846267
  * SEP101 - Lab 10: Simulator
