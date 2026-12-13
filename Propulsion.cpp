@@ -12,3 +12,14 @@
 #include <iostream>
 
 
+Propulsion::Propulsion(){
+    this->fuelLevel = 0.0;
+    this->lightLevel = 0.0;
+}
+
+Propulsion::Propulsion(double initialFuel,
+                       double initialLight){
+    AddFuel(initialFuel);
+    SetLightLevel(initialLight);
+}
+
