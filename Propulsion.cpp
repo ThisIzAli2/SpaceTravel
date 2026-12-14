@@ -1,6 +1,6 @@
 /**
  * File Name: Propulsion.cpp
- * Name : Seyed Ali Mirmohammad 
+ * Name : Seyed Ali Mirmohammad & Murilo Colombo
  * Student Number : 103846267
  * SEP101 - Lab 10: Simulator
  */

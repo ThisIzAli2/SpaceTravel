@@ -1,6 +1,6 @@
 /**
  * File Name: Starship.cpp
- * Name : Seyed Ali Mirmohammad 
+ * Name : Seyed Ali Mirmohammad & Murilo Colombo
  * Student Number : 103846267
  * SEP101 - Assignment 2
  */
